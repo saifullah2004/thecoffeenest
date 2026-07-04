@@ -1,0 +1,108 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+    width: 100%;
+    background-color: #3b141c;
+    position: fixed;
+    z-index: 5;
+
+}
+ /* .section-content {
+  margin: 0 auto;
+  padding: 0 20px;
+  max-width: 1300px;
+} */
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0px 60px 0 60px;
+    padding: 30px;
+
+}
+.nav-menu{
+    list-style: none;
+    display: flex;
+    gap: 50px;
+
+}
+ a{
+    text-decoration: none;
+    color: white;
+}
+.nav-logo .logo-text{
+    font-size: 30px;
+}
+.nav-item .item-link{
+    font-size: 20px;
+}
+.nav-menu .nav-item{
+    padding: 10px;
+    
+}
+.nav-menu .nav-item:hover{
+    background-color: #f3961c;
+    border-radius: 20px;
+    color: #3b141c;
+}
+.hero-section{
+    min-height: 100vh;
+    background-color: #3b141c;
+    color: #fff;
+}
+.hero-section .section-content{
+    display: flex;
+  padding-top: 40px;
+  align-items: center;
+  min-height: 100vh;
+  justify-content: space-between;
+}
+.hero-section .section-content .hero-section-detail{
+    margin-left: 70px;
+}
+.hero-section-detail .title{
+    font-size: xx-large;
+    color: #f3961c;
+  font-family: "Miniver", sans-serif;
+}
+.hero-section-detail .subtitle{
+    margin-top: 8px;
+    font-size: x-large;
+  max-width: 70%;
+}
+.hero-section-detail .description{
+    font-size: x-large;
+    max-width: 70%;
+  margin: 24px 0 40px;
+}
+.hero-image-wrapper img{
+    max-width: 500px;
+  margin-right: 100px;
+}
+.hero-section-detail .buttons{
+    display: flex;
+    gap: 20px;
+}
+.hero-section-detail .button{
+    background-color: #f3961c;
+    padding: 10px;
+    border-radius: 15px;
+    border: 2px solid transparent;
+    font-size: 20px;
+    font-weight: 500px;
+}
+.hero-section-detail .button:hover,
+.hero-section-detail .buttons .contact_us
+{
+    background-color: transparent;
+    color: #fff;
+    border-color: #fff;
+}
+.hero-section-detail .buttons .contact_us:hover{
+    background-color: #f3961c;
+    border: 2px solid transparent;
+}
